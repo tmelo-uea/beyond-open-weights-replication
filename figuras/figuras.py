@@ -36,6 +36,8 @@ GRUPOS = [
     ("Continuity (earlier paper)", ["Llama-3.1-70B", "Mixtral-8x22B", "Mistral-Large-3-675B", "DeepSeek-R1",
         "Muse-Glimmer-30B", "OpenEuroLLM-Prelude-9B", "Fronteira proprietaria (GPT/Claude/Gemini)"]),
 ]
+BASE_EN = {"DeepSeek-R1": "DeepSeek-V3-Base", "K-EXAONE-2.0": "upcycled (K-EXAONE)", "Solar-Open2-250B": "partly Solar Open 1",
+           "HyperCLOVA-X-SEED-32B-Think": "Qwen2.5-VL vision encoder"}
 COLUNAS = ["L1", "D1", "D2", "D3", "C1", "C2", "C3", "P1", "P2", "R1", "R2"]
 ESTILO = {"A": ("#2a78d6", "white"), "N": ("#ebeae6", TINTA), "ND": ("white", TINTA2)}
 
@@ -66,7 +68,9 @@ def fig_auditoria():
             ax.text(len(COLUNAS) + 0.3, y + 0.5, "yes" if r["osaid"] == "atende" else "no", va="center",
                     fontsize=7.5, color=TINTA, fontweight="bold" if r["osaid"] == "atende" else "normal")
             ax.text(len(COLUNAS) + 1.9, y + 0.5, "—" if mof == "nenhuma" else mof, va="center", fontsize=7.5, color=TINTA)
-            if r["base_herdada"]:
+            if m in BASE_EN:
+                base_txt = BASE_EN[m]
+            elif r["base_herdada"]:
                 base_txt = r["modelo_base"].split(" (")[0]
             elif r["modelo_base"].startswith("nativo"):
                 base_txt = "native"

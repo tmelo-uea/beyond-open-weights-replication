@@ -73,9 +73,11 @@ Epoch AI data are used under CC BY 4.0. Azure traces are used under CC BY 4.0.
 
 ## Changes
 
-### 1.1.1 (November 2026)
+### 1.1.1 (December 2026)
 
 - Supplementary Table S8 extended with the human second coder (Tables S8b and S8c).
+- Tucano 2 models: country of origin corrected to Germany (University of Bonn) (`auditoria/notas_en.csv`, Table S3).
+- Fig. S1: base-model labels aligned with Table S2 (`figuras/figuras.py`). No code or result changed.
 
 ### 1.1.0 (November 2026)
 
@@ -86,4 +88,4 @@ Epoch AI data are used under CC BY 4.0. Azure traces are used under CC BY 4.0.
 
 ### 1.0.0 (October 2026)
 
-- Version described in the submitted article.
+- First archived version.
