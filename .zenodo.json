@@ -68,5 +68,5 @@
       "resource_type": "publication-preprint"
     }
   ],
-  "notes": "Archived version of the replication package for the associated article, submitted to IEEE Transactions on Technology and Society. After publication, a new version will add the article's DOI as an isSupplementTo relation."
+  "notes": "Archived version of the replication package for the associated article. After publication, a new version will add the article's DOI as an isSupplementTo relation."
 }
